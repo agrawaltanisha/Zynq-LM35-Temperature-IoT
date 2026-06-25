@@ -1,0 +1,21 @@
+#-----------------------------------------------------------
+# Vivado v2022.1 (64-bit)
+# SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+# IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+# Start of session at: Thu Jun 25 00:42:30 2026
+# Process ID: 25944
+# Current directory: C:/Users/vt687/AppData/Roaming/Xilinx/Vivado
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent26552
+# Log file: C:/Users/vt687/AppData/Roaming/Xilinx/Vivado/vivado.log
+# Journal file: C:/Users/vt687/AppData/Roaming/Xilinx/Vivado\vivado.jou
+# Running On: DIVYANSH, OS: Windows, CPU Frequency: 3194 MHz, CPU Physical cores: 16, Host memory: 16539 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/Vivado_projects/zynq_temp/zynq_temp.xpr
+update_compile_order -fileset sources_1
+open_bd_design {D:/Vivado_projects/zynq_temp/zynq_temp.srcs/sources_1/bd/design_1/design_1.bd}
+archive_project D:/Vivado_projects/zynq_temp.xpr.zip -temp_dir C:/Users/vt687/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-25944-DIVYANSH -force -exclude_run_results -include_config_settings
+close_project
+open_project D:/Vivado_projects/ip_repo/temp_zynq/edit_temp_zynq_v1_0.xpr
+update_compile_order -fileset sources_1
+archive_project D:/Vivado_projects/edit_temp_zynq_v1_0.xpr.zip -temp_dir C:/Users/vt687/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-25944-DIVYANSH -force -exclude_run_results -include_config_settings
