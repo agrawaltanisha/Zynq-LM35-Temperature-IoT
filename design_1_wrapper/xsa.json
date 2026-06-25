@@ -1,0 +1,98 @@
+{
+    "versionMajor": "0",
+    "versionMinor": "0",
+    "usesPR": "false",
+    "platformState": "pre_synth",
+    "topModuleName": "design_1_wrapper",
+    "acceleratorBinaryFormat": "xclbin2",
+    "acceleratorBinaryContent": "bitstream",
+    "validAcceleratorBinaryContentValues": "dcp,bitstream",
+    "dcpFunctionStripped": "false",
+    "dcpEncrypted": "false",
+    "defaultOutputType": "hw_export",
+    "designIntent": {
+        "dataCenter": {
+            "value": "false",
+            "explicit": "false"
+        },
+        "embedded": {
+            "value": "false",
+            "explicit": "false"
+        },
+        "externalHost": {
+            "value": "false",
+            "explicit": "false"
+        },
+        "serverManaged": {
+            "value": "false",
+            "explicit": "false"
+        }
+    },
+    "board": {
+        "name": "allaboutfpga.com:edgez7_10:1.0",
+        "vendor": "allaboutfpga.com",
+        "part": "xc7z010clg400-1",
+        "boardPart": "allaboutfpga.com:edgez7_10:part0:1.0",
+        "imageFileHdpi": "EDGE-ZYNQ.jpg"
+    },
+    "devices": [
+        {
+            "name": "fpga0",
+            "type": "8",
+            "fpgaPart": "zynq:xc7z010:clg400:-1",
+            "part": {
+                "name": "xc7z010clg400-1",
+                "architecture": "zynq",
+                "device": "xc7z010",
+                "package": "clg400",
+                "speedGrade": "-1"
+            },
+            "core": {
+                "name": "OCL_REGION_0",
+                "type": "clc_region",
+                "numComputeUnits": "60",
+                "availableResources": {
+                    "bramCount": "60",
+                    "dspCount": "80",
+                    "lutCount": "16766",
+                    "registerCount": "34012"
+                }
+            }
+        }
+    ],
+    "files": [
+        {
+            "name": "design_1_wrapper.bit",
+            "type": "FULL_BIT"
+        }
+    ],
+    "vendor": "xilinx",
+    "boardId": "edgez7_10",
+    "description": "Vivado generated Hardware Platform",
+    "uniqueName": "xilinx:edgez7_10::0.0",
+    "fpgaPart": "zynq",
+    "fpgaDevice": "xc7z010",
+    "unifiedPlatform": "true",
+    "expandablePlatform": "false",
+    "hardware": "true",
+    "softwareEmulation": "true",
+    "hardwareEmulation": "false",
+    "hardwareEmuPlatform": "false",
+    "usesNIFD": "false",
+    "generatedName": "Vivado",
+    "generatedVersion": "2022.1",
+    "generatedChangeList": "3526262",
+    "generatedIpChangeList": "3524634",
+    "generatedTimestamp": "Wed Jun 24 20:09:19 2026",
+    "idCode": "03722093",
+    "designIDs": {
+        "designID": "1878744899"
+    },
+    "resources": [
+        {
+            "type": "REG",
+            "count": "34012"
+        }
+    ]
+}
+
